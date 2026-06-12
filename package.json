@@ -1,0 +1,12 @@
+{
+  "name": "kakemiru-legal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/import-from-app.mjs ../kakemiru_app",
+    "sync:check": "node scripts/import-from-app.mjs --check ../kakemiru_app",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "check": "npm run sync:check && npm run build && npm run verify"
+  }
+}
